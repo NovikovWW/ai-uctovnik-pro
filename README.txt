@@ -1,0 +1,1 @@
+Add OPENAI_API_KEY, TG_BOT_TOKEN, TG_CHAT_ID in Netlify Environment Variables.

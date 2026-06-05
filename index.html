@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="sk"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Účtovník Slovensko</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+<nav><div class="logo">AI Účtovník</div><a href="#kontakt">Kontakt</a></nav>
+<h1>Moderné účtovníctvo pre firmy a živnostníkov</h1>
+<p>AI chat, dane, DPH, mzdy a účtovníctvo.</p>
+</header>
+
+<section class="services">
+<div class="card">Účtovníctvo</div>
+<div class="card">DPH</div>
+<div class="card">Mzdy</div>
+<div class="card">Daňové priznania</div>
+</section>
+
+<section>
+<h2>AI Chat</h2>
+<textarea id="question" placeholder="Napíšte otázku"></textarea>
+<button onclick="askAI()">Opýtať sa</button>
+<div id="answer"></div>
+</section>
+
+<section id="kontakt">
+<h2>Kontakt</h2>
+<input id="name" placeholder="Meno">
+<input id="phone" placeholder="Telefón">
+<textarea id="message" placeholder="Správa"></textarea>
+<button onclick="sendContact()">Odoslať</button>
+<div id="contactResult"></div>
+</section>
+
+<script src="script.js"></script>
+</body></html>
